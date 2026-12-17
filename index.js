@@ -34,7 +34,7 @@ router.get('/goodbye/:name', (req, res) => {
 router.post('/sum', (req, res) => {
   var num1 = Number(req.body.num1) // read num1 from the body and convert it to a number
   var num2 = Number(req.body.num2) // read num2 from the body and convert it to a number
-  res.json({ message: 'The sum is ' + (num1 + num2) }) // send back the total as JSON, e.g. {"message": "The sum is 12"}
+  res.json({ message: 'The sum is ' + (num1 + num2) }) // send back the total as JSON, eg. {"message": "The sum is 12"}
 })
 
 // all routes above start with /api
